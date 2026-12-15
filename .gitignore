@@ -11,3 +11,6 @@ venv/
 
 # VS Code settings
 .vscode/
+
+# Code Runner temporary files
+tempCodeRunnerFile.py
